@@ -11,6 +11,9 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
         node: [20, 24]
+        # Node 20 can't expand test/*.test.js by itself, and neither can the Windows shell.
+        exclude:
+          - { os: windows-latest, node: 20 }
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v5
