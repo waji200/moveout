@@ -63,6 +63,8 @@ Needs Node.js 20.11 or newer.
 
 Something in your app it missed? Open an issue with the line of code. Each check is one short function in [`src/checks.js`](src/checks.js).
 
+Want someone to move your app out of Lovable for you? [Hire me on Upwork](https://www.upwork.com/freelancers/~01bb8851350d60c242).
+
 ## Licence
 
 MIT © [Wajahat Baig](https://github.com/waji200). Not affiliated with Lovable.
