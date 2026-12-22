@@ -1,0 +1,22 @@
+{
+  "name": "moveout",
+  "version": "0.1.0",
+  "description": "Find everything that ties your app to Lovable, fix what can be fixed, and get a checklist for the rest.",
+  "type": "module",
+  "bin": { "moveout": "bin/moveout.js" },
+  "exports": { ".": "./src/index.js", "./package.json": "./package.json" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": ["lovable", "supabase", "migration", "self-hosting", "vercel", "netlify", "vite", "vibe-coding", "cli"],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/waji200/moveout.git" },
+  "bugs": "https://github.com/waji200/moveout/issues",
+  "homepage": "https://github.com/waji200/moveout#readme",
+  "dependencies": { "@babel/parser": "^7.28.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.9.0" }
+}

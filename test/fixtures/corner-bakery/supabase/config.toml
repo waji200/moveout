@@ -1,0 +1,4 @@
+project_id = "abcdefghijklmnopqrst"
+
+[functions.ask-baker]
+verify_jwt = false
