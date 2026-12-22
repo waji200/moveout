@@ -8,7 +8,7 @@
   "files": ["bin", "src", "README.md", "LICENSE"],
   "engines": { "node": ">=20.11" },
   "scripts": {
-    "test": "node --test \"test/*.test.js\"",
+    "test": "node --test test/*.test.js",
     "typecheck": "tsc -p tsconfig.json"
   },
   "keywords": ["lovable", "supabase", "migration", "self-hosting", "vercel", "netlify", "vite", "vibe-coding", "cli"],
