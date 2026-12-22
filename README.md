@@ -36,7 +36,7 @@ npx github:waji200/moveout --fix --from https://your-app.lovable.app
 ## Good to know
 
 - **Undo is one command.** `--fix` refuses to run with uncommitted changes, so `git diff` shows exactly what it did.
-- **Your keys stay put.** It never reads values out of `.env` into the files it writes, and sends nothing anywhere. The only network request is to the address you give with `--from`.
+- **Your keys stay put.** It never copies keys out of `.env`, and it sends nothing anywhere. The only network request is to the address you give with `--from`.
 - **It moves code, not data.** Exporting the database and copying storage files is in the checklist, because those need your login.
 - **Keep the Lovable project until you're done.** The uploaded files disappear with it.
 - It reads React + Vite projects and the newer TanStack Start ones.
